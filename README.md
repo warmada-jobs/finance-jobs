@@ -1,16 +1,16 @@
 # US Finance Jobs
 
-Open finance roles at US employers: 161 finance roles at 115 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=finance).** Last updated 2026-11-28.
+Open finance roles at US employers: 161 finance roles at 115 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=finance).** Last updated 2026-11-29.
 
 All 161 are listed below. Browse the newest on [warmada.com/jobs/finance](https://warmada.com/jobs/finance?utm_source=github&utm_medium=list&utm_campaign=finance).
 
-**By city:** New York (42) · San Francisco (24) · Boston (1) · Austin (2) · Chicago (3) · Los Angeles (3) · Denver (3) · Atlanta (4) · Dallas (3) · Houston (1) · Philadelphia (1) · Remote (41) · Elsewhere in the US (33)
+**By city:** New York (43) · San Francisco (24) · Boston (1) · Austin (2) · Chicago (3) · Los Angeles (3) · Denver (3) · Atlanta (4) · Dallas (3) · Houston (1) · Philadelphia (1) · Remote (39) · Elsewhere in the US (34)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when keywords in its title say it is a finance role, so one can land on the wrong list. A role in several cities is listed once, under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## New York (42)
+## New York (43)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -40,6 +40,7 @@ A bad listing? Email hello@warmada.com with the link.
 | Fubo | Senior Staff Accountant | New York, NY | Nov 19 | [Apply](https://careers.fubo.tv/fubotv-job-openings/?gh_jid=8402702) · [Find the hiring manager](https://warmada.com/job/fubo-senior-staff-accountant-3db53c2c-47fc-4e62-a802-ac36134220d0?utm_source=github&utm_medium=list&utm_campaign=finance) |
 | [MongoDB](https://warmada.com/companies/mongodb?utm_source=github&utm_medium=list&utm_campaign=finance) | 2027 - Tax Intern, New York City | New York City | Nov 19 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8301842) · [Find the hiring manager](https://warmada.com/job/mongodb-2027-tax-intern-new-york-city-94e9c26e-9b9c-46f8-b4fb-1fd38c5da6cd?utm_source=github&utm_medium=list&utm_campaign=finance) |
 | Farther | Senior Financial Planner | Hybrid - New York, NY | Nov 19 | [Apply](https://job-boards.greenhouse.io/fartherfinance/jobs/4755027005) · [Find the hiring manager](https://warmada.com/job/farther-senior-financial-planner-d9eff524-f370-47b8-b194-4e5f502617a3?utm_source=github&utm_medium=list&utm_campaign=finance) |
+| Volta | US Tax Director | New York, NY | Nov 19 | [Apply](https://jobs.ashbyhq.com/volta/da6b360f-6bf3-4916-befe-2f96c9c17e90) · [Find the hiring manager](https://warmada.com/job/volta-us-tax-director-147294c8-a767-47fe-a7a7-c593bb16c9c3?utm_source=github&utm_medium=list&utm_campaign=finance) |
 | [Hudson River Trading](https://warmada.com/companies/hudson-river-trading?utm_source=github&utm_medium=list&utm_campaign=finance) | Senior Corporate Accountant | New York, NY, United States | Nov 19 | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8400678) · [Find the hiring manager](https://warmada.com/job/hudson-river-trading-senior-corporate-accountant-263431a6-21e3-4a28-846b-30c0706e17f6?utm_source=github&utm_medium=list&utm_campaign=finance) |
 | EnergyHub | Head of Strategic Finance | Brooklyn, New York | Nov 18 | [Apply](https://job-boards.greenhouse.io/energyhub/jobs/8945276002) · [Find the hiring manager](https://warmada.com/job/energyhub-head-of-strategic-finance-94bcc24b-12ad-4327-ad1e-941b3fb9a047?utm_source=github&utm_medium=list&utm_campaign=finance) |
 | [Stripe](https://warmada.com/companies/stripe?utm_source=github&utm_medium=list&utm_campaign=finance) | Accounts Receivable Analyst | SEA, NYC | Nov 18 | [Apply](https://stripe.com/jobs/search?gh_jid=8375966) · [Find the hiring manager](https://warmada.com/job/stripe-accounts-receivable-analyst-50766784-0771-49f5-925e-2e3640e9280d?utm_source=github&utm_medium=list&utm_campaign=finance) |
@@ -152,7 +153,7 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [FORT Robotics](https://warmada.com/companies/fort-robotics?utm_source=github&utm_medium=list&utm_campaign=finance) | Accounting Manager | Philadelphia, PA | Nov 16 | [Apply](https://job-boards.greenhouse.io/fortrobotics/jobs/4754619005) · [Find the hiring manager](https://warmada.com/job/fort-robotics-accounting-manager-8ae145ef-e66b-4113-8a48-2ef0ced43dea?utm_source=github&utm_medium=list&utm_campaign=finance) |
 
-## Remote (41)
+## Remote (39)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -195,14 +196,13 @@ A bad listing? Email hello@warmada.com with the link.
 | [Terac](https://warmada.com/companies/terac?utm_source=github&utm_medium=list&utm_campaign=finance) | Accounting Professionals: Interview on Reconciliation Workflows | United States | Nov 16 | [Apply](https://jobs.ashbyhq.com/terac/21d0f565-1103-4880-9a79-ed3b06a04210) · [Find the hiring manager](https://warmada.com/job/terac-accounting-professionals-interview-on-reconciliation-workflows-5057d15e-99f1-45b5-85ee-2f9e3ae7cde7?utm_source=github&utm_medium=list&utm_campaign=finance) |
 | [Terac](https://warmada.com/companies/terac?utm_source=github&utm_medium=list&utm_campaign=finance) | Finance and Operations Leaders: Interview on Reconciliation Infrastructure | United States | Nov 16 | [Apply](https://jobs.ashbyhq.com/terac/23589c2b-0c68-4535-b1cc-d59310a203c4) · [Find the hiring manager](https://warmada.com/job/terac-finance-and-operations-leaders-interview-on-reconciliation-infrastructure-806f21e2-7c0d-43ce-a4e4-50ad67d20382?utm_source=github&utm_medium=list&utm_campaign=finance) |
 | [OpenLoop Health](https://warmada.com/companies/openloop-health?utm_source=github&utm_medium=list&utm_campaign=finance) | Sr. Director, Accounting Projects &amp; Integrations | United States - Remote | Nov 15 | [Apply](https://jobs.ashbyhq.com/openloophealth/0d9a116b-049d-4aa0-85d1-a8daac346c18) · [Find the hiring manager](https://warmada.com/job/openloop-health-sr-director-accounting-projects-and-integrations-6d6976e7-0323-4d07-9156-43395822e8f2?utm_source=github&utm_medium=list&utm_campaign=finance) |
-| [Clickup](https://warmada.com/companies/clickup?utm_source=github&utm_medium=list&utm_campaign=finance) | Strategic Finance Manager | United States | Nov 15 | [Apply](https://jobs.ashbyhq.com/clickup/abf2b712-b509-4ee4-89b0-770cf2dd5902) · [Find the hiring manager](https://warmada.com/job/clickup-strategic-finance-manager-d9a2f46e-f35f-4794-9a47-892eaf947527?utm_source=github&utm_medium=list&utm_campaign=finance) |
-| [1password](https://warmada.com/companies/1password?utm_source=github&utm_medium=list&utm_campaign=finance) | Strategic Finance Analyst - 15 Month Contract | Remote (United States \| Canada) | Nov 14 | [Apply](https://jobs.ashbyhq.com/1password/6d3acd23-5a6d-4e38-bf5a-bee4d9a3460b) · [Find the hiring manager](https://warmada.com/job/1password-strategic-finance-analyst-15-month-contract-0e4b28d4-fb23-415e-a877-27e2d498c914?utm_source=github&utm_medium=list&utm_campaign=finance) |
 
-## Elsewhere in the US (33)
+## Elsewhere in the US (34)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [Lucid Motors](https://warmada.com/companies/lucid-motors?utm_source=github&utm_medium=list&utm_campaign=finance) | Financial Planning &amp; Analysis Intern | Amsterdam, NH | Nov 26 | [Apply](https://lucidmotors.com/careers/search/5306601007?gh_jid=5306601007) · [Find the hiring manager](https://warmada.com/job/lucid-motors-financial-planning-and-analysis-intern-1517c678-4366-4de4-bd96-45dbb9abc3b3?utm_source=github&utm_medium=list&utm_campaign=finance) |
+| Wayflyer | Graduate Credit Analyst | Charlotte, North Carolina | Nov 26 | [Apply](https://jobs.ashbyhq.com/wayflyer/39556af7-07f0-40ac-9d1b-ca141beace27) · [Find the hiring manager](https://warmada.com/job/wayflyer-graduate-credit-analyst-a965b3ed-b755-457a-a6cb-e63dfcacab31?utm_source=github&utm_medium=list&utm_campaign=finance) |
 | Go Nimbly | Director of Finance | Remote - California, Colorado, Georgia, Illinois, Massachusetts, New Hampshire, New York, North Carolina, Oregon, Pennsylvania, Texas, Utah | Nov 25 | [Apply](https://jobs.ashbyhq.com/go-nimbly/64177fb4-b146-4228-8b0b-bccbbd72e8f2) · [Find the hiring manager](https://warmada.com/job/go-nimbly-director-of-finance-19595af0-5a7f-480e-bc8f-b422fcaa2125?utm_source=github&utm_medium=list&utm_campaign=finance) |
 | [GHX](https://warmada.com/companies/ghx?utm_source=github&utm_medium=list&utm_campaign=finance) | Strategic FP&amp;A Director | Office Location or Remote - USA | Nov 25 | [Apply](https://job-boards.greenhouse.io/globalhealthcareexchangeinc/jobs/4756958005) · [Find the hiring manager](https://warmada.com/job/ghx-strategic-fp-and-a-director-cf1144b2-6454-41bc-8dba-b4eb9e24c977?utm_source=github&utm_medium=list&utm_campaign=finance) |
 | [Block](https://warmada.com/companies/block?utm_source=github&utm_medium=list&utm_campaign=finance) | Senior Model Risk Analyst, AI &amp; Model Risk | Bay Area, CA, United States of America | Nov 25 | [Apply](http://block.xyz/careers/jobs/5494600008?gh_jid=5494600008) · [Find the hiring manager](https://warmada.com/job/block-senior-model-risk-analyst-ai-and-model-risk-ccdd04e9-e593-4d3f-bc81-a0b270865ac8?utm_source=github&utm_medium=list&utm_campaign=finance) |
