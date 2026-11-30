@@ -1,16 +1,16 @@
 # US Finance Jobs
 
-Open finance roles at US employers: 161 finance roles at 115 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=finance).** Last updated 2026-11-29.
+Open finance roles at US employers: 148 finance roles at 108 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=finance).** Last updated 2026-11-30.
 
-All 161 are listed below. Browse the newest on [warmada.com/jobs/finance](https://warmada.com/jobs/finance?utm_source=github&utm_medium=list&utm_campaign=finance).
+All 148 are listed below. Browse the newest on [warmada.com/jobs/finance](https://warmada.com/jobs/finance?utm_source=github&utm_medium=list&utm_campaign=finance).
 
-**By city:** New York (43) · San Francisco (24) · Boston (1) · Austin (2) · Chicago (3) · Los Angeles (3) · Denver (3) · Atlanta (4) · Dallas (3) · Houston (1) · Philadelphia (1) · Remote (39) · Elsewhere in the US (34)
+**By city:** New York (40) · San Francisco (23) · Boston (1) · Austin (2) · Chicago (3) · Los Angeles (2) · Denver (3) · Atlanta (3) · Dallas (3) · Houston (1) · Remote (33) · Elsewhere in the US (34)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when keywords in its title say it is a finance role, so one can land on the wrong list. A role in several cities is listed once, under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## New York (43)
+## New York (40)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -54,17 +54,14 @@ A bad listing? Email hello@warmada.com with the link.
 | [Monks](https://warmada.com/companies/monks?utm_source=github&utm_medium=list&utm_campaign=finance) | Senior Manager, FP&amp;A | New York, New York, United States | Nov 17 | [Apply](https://www.monks.com/careers/6236396004/job?gh_jid=6236396004) · [Find the hiring manager](https://warmada.com/job/monks-senior-manager-fp-and-a-7cecf24a-436c-45ba-8d5a-e30261b85fec?utm_source=github&utm_medium=list&utm_campaign=finance) |
 | Dashlane | Strategic Finance Lead | New York, NY | Nov 17 | [Apply](https://job-boards.greenhouse.io/dashlane/jobs/8394118) · [Find the hiring manager](https://warmada.com/job/dashlane-strategic-finance-lead-d1e83d6c-3444-48f2-bb8d-90f93845e134?utm_source=github&utm_medium=list&utm_campaign=finance) |
 | Citizen | VP, Finance and Business Operations | New York City | Nov 17 | [Apply](https://jobs.ashbyhq.com/Citizen/dba215cd-431c-4e99-a47f-4e047de874dd) · [Find the hiring manager](https://warmada.com/job/citizen-vp-finance-and-business-operations-24b9853b-3c82-4cc9-98b0-515348c29065?utm_source=github&utm_medium=list&utm_campaign=finance) |
-| [Palmetto Clean Technology](https://warmada.com/companies/palmetto-clean-technology?utm_source=github&utm_medium=list&utm_campaign=finance) | Capital Markets Analyst - Project Finance | New York, NY, USA | Nov 16 | [Apply](https://job-boards.greenhouse.io/palmettocleantech/jobs/5483897008) · [Find the hiring manager](https://warmada.com/job/palmetto-clean-technology-capital-markets-analyst-project-finance-54ffcb0a-755a-40ed-bc54-07f78a4cd5bc?utm_source=github&utm_medium=list&utm_campaign=finance) |
-| [Newsweek](https://warmada.com/companies/newsweek?utm_source=github&utm_medium=list&utm_campaign=finance) | Senior Financial Analyst - FP&amp;A | New York, New York | Nov 16 | [Apply](https://job-boards.greenhouse.io/newsweek/jobs/4728713006) · [Find the hiring manager](https://warmada.com/job/newsweek-senior-financial-analyst-fp-and-a-146b193e-1c43-4a3c-b3ea-f1f5009febc3?utm_source=github&utm_medium=list&utm_campaign=finance) |
-| [Newsweek](https://warmada.com/companies/newsweek?utm_source=github&utm_medium=list&utm_campaign=finance) | Manager/Sr. Manager of Revenue FP&amp;A | New York, New York | Nov 16 | [Apply](https://job-boards.greenhouse.io/newsweek/jobs/4728720006) · [Find the hiring manager](https://warmada.com/job/newsweek-manager-sr-manager-of-revenue-fp-and-a-9add9afc-4802-4f4c-b388-fc49a3756060?utm_source=github&utm_medium=list&utm_campaign=finance) |
 
-## San Francisco (24)
+## San Francisco (23)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | Bounce | Controller | San Francisco, California | Nov 27 | [Apply](https://jobs.ashbyhq.com/Bounce/35036c5f-e798-49f0-b36a-4022e779d247) · [Find the hiring manager](https://warmada.com/job/bounce-controller-30aa3c83-383e-480a-8925-3749fec3930d?utm_source=github&utm_medium=list&utm_campaign=finance) |
 | [Asana](https://warmada.com/companies/asana?utm_source=github&utm_medium=list&utm_campaign=finance) | SEC Reporting and Equity Accounting Manager | San Francisco | Nov 24 | [Apply](https://www.asana.com/jobs/apply/8386666?gh_jid=8386666) · [Find the hiring manager](https://warmada.com/job/asana-sec-reporting-and-equity-accounting-manager-b0bb1b87-2b0b-472d-983f-42c065e9c3a6?utm_source=github&utm_medium=list&utm_campaign=finance) |
-| AfterQuery | Strategic Finance Lead | San Francisco | Nov 24 | [Apply](https://jobs.ashbyhq.com/AfterQuery/2ab942af-da3d-461b-811f-5d568a666b03) · [Find the hiring manager](https://warmada.com/job/afterquery-strategic-finance-lead-ae4fc3f7-da60-4e1e-b58c-705e5895ebe2?utm_source=github&utm_medium=list&utm_campaign=finance) |
+| [AfterQuery](https://warmada.com/companies/afterquery?utm_source=github&utm_medium=list&utm_campaign=finance) | Strategic Finance Lead | San Francisco | Nov 24 | [Apply](https://jobs.ashbyhq.com/AfterQuery/2ab942af-da3d-461b-811f-5d568a666b03) · [Find the hiring manager](https://warmada.com/job/afterquery-strategic-finance-lead-ae4fc3f7-da60-4e1e-b58c-705e5895ebe2?utm_source=github&utm_medium=list&utm_campaign=finance) |
 | [Airbnb](https://warmada.com/companies/airbnb?utm_source=github&utm_medium=list&utm_campaign=finance) | Tax Senior Principal, New Business Initiatives | San Francisco, United States | Nov 23 | [Apply](https://careers.airbnb.com/positions/8411290?gh_jid=8411290) · [Find the hiring manager](https://warmada.com/job/airbnb-tax-senior-principal-new-business-initiatives-18cf4939-8fc3-4e78-8ed3-4662987c06d8?utm_source=github&utm_medium=list&utm_campaign=finance) |
 | [OpenAI](https://warmada.com/companies/openai?utm_source=github&utm_medium=list&utm_campaign=finance) | Sr Structured Finance Execution Lead | San Francisco | Nov 23 | [Apply](https://jobs.ashbyhq.com/openai/b57d8763-c8aa-47db-b8c5-9f1807499372) · [Find the hiring manager](https://warmada.com/job/openai-sr-structured-finance-execution-lead-035f53b9-c168-4e92-bf9f-e35d0d1dd7c4?utm_source=github&utm_medium=list&utm_campaign=finance) |
 | [Stripe](https://warmada.com/companies/stripe?utm_source=github&utm_medium=list&utm_campaign=finance) | Indirect Tax Systems Specialist | Seattle, San Francisco, Chicago, New York, Remote | Nov 23 | [Apply](https://stripe.com/jobs/search?gh_jid=7997359) · [Find the hiring manager](https://warmada.com/job/stripe-indirect-tax-systems-specialist-7b40f7d0-fafe-467e-b9e5-d96bdc2114a0?utm_source=github&utm_medium=list&utm_campaign=finance) |
@@ -85,7 +82,6 @@ A bad listing? Email hello@warmada.com with the link.
 | Radical Numerics | Strategic Finance Manager | San Francisco | Nov 17 | [Apply](https://jobs.ashbyhq.com/radical-numerics/dbc16f1b-4b00-4767-821a-d5120a96c886) · [Find the hiring manager](https://warmada.com/job/radical-numerics-strategic-finance-manager-4acca039-fdf3-4259-a82b-a1bc4f36ca7e?utm_source=github&utm_medium=list&utm_campaign=finance) |
 | [Bozzuto](https://warmada.com/companies/bozzuto?utm_source=github&utm_medium=list&utm_campaign=finance) | Regional Portfolio Manager - Northern California | San Francisco, CA, 94130 | Nov 17 | [Apply](https://www.bozzuto.com/careers/job-search/5484187008/?gh_jid=5484187008) · [Find the hiring manager](https://warmada.com/job/bozzuto-regional-portfolio-manager-northern-california-30d104e8-2572-44e4-95dc-ffdffefb6a79?utm_source=github&utm_medium=list&utm_campaign=finance) |
 | [Exa](https://warmada.com/companies/exa?utm_source=github&utm_medium=list&utm_campaign=finance) | Strategic Finance | San Francisco, California | Nov 16 | [Apply](https://jobs.ashbyhq.com/exa/99942bff-2e05-49a9-8072-a407125da7b7) · [Find the hiring manager](https://warmada.com/job/exa-strategic-finance-89d6ec8d-0236-4d2a-af9e-3ad8e4af37a1?utm_source=github&utm_medium=list&utm_campaign=finance) |
-| [Paraform](https://warmada.com/companies/paraform?utm_source=github&utm_medium=list&utm_campaign=finance) | Head of Finance | San Francisco | Nov 16 | [Apply](https://jobs.ashbyhq.com/paraform/af7a0f94-0b51-4ed5-bf33-4867c32871c1) · [Find the hiring manager](https://warmada.com/job/paraform-head-of-finance-d931280c-12d7-4033-91f7-95416c896ffa?utm_source=github&utm_medium=list&utm_campaign=finance) |
 
 ## Boston (1)
 
@@ -108,13 +104,12 @@ A bad listing? Email hello@warmada.com with the link.
 | Optiver | FutureFocus: Quants (Trading &amp; Research) 2027 | Chicago, Illinois, United States | Nov 20 | [Apply](https://www.optiver.com/join-us/jobs/8843445002/?gh_jid=8843445002) · [Find the hiring manager](https://warmada.com/job/optiver-futurefocus-quants-trading-and-research-2027-a17d5821-1167-4c22-8edd-db9212ff6c87?utm_source=github&utm_medium=list&utm_campaign=finance) |
 | [Rush Street Interactive](https://warmada.com/companies/rush-street-interactive?utm_source=github&utm_medium=list&utm_campaign=finance) | Payroll Specialist | Chicago | Nov 19 | [Apply](https://job-boards.greenhouse.io/rushstreetinteractive/jobs/6265577004) · [Find the hiring manager](https://warmada.com/job/rush-street-interactive-payroll-specialist-f9a26a06-954b-433c-b48f-db45c5d8351c?utm_source=github&utm_medium=list&utm_campaign=finance) |
 
-## Los Angeles (3)
+## Los Angeles (2)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [General Matter](https://warmada.com/companies/general-matter?utm_source=github&utm_medium=list&utm_campaign=finance) | Finance Associate, Site Selection &amp; Development | Los Angeles, CA | Nov 20 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5489891008) · [Find the hiring manager](https://warmada.com/job/general-matter-finance-associate-site-selection-and-development-7bf9da09-cf4b-4e1f-9756-c813174fb9da?utm_source=github&utm_medium=list&utm_campaign=finance) |
 | [Riot Games](https://warmada.com/companies/riot-games?utm_source=github&utm_medium=list&utm_campaign=finance) | Senior Asset &amp; Portfolio Manager | Los Angeles, USA | Nov 19 | [Apply](https://www.riotgames.com/en/work-with-us/job/8393530?gh_jid=8393530) · [Find the hiring manager](https://warmada.com/job/riot-games-senior-asset-and-portfolio-manager-de6d11d7-85e8-4130-8a27-71a89a31314a?utm_source=github&utm_medium=list&utm_campaign=finance) |
-| [Riot Games](https://warmada.com/companies/riot-games?utm_source=github&utm_medium=list&utm_campaign=finance) | Internal Audit Staff | Los Angeles, USA | Nov 16 | [Apply](https://www.riotgames.com/en/work-with-us/job/8357220?gh_jid=8357220) · [Find the hiring manager](https://warmada.com/job/riot-games-internal-audit-staff-12811a41-3ad9-42ea-9b82-bdcc8ffbfe4b?utm_source=github&utm_medium=list&utm_campaign=finance) |
 
 ## Denver (3)
 
@@ -124,14 +119,13 @@ A bad listing? Email hello@warmada.com with the link.
 | [Rowan Digital Infrastructure](https://warmada.com/companies/rowan-digital-infrastructure?utm_source=github&utm_medium=list&utm_campaign=finance) | Director, Financial Planning &amp; Analysis | Denver, CO Office | Nov 19 | [Apply](https://jobs.ashbyhq.com/rowan/c189e151-0fb9-4ea8-8661-3e41ac90598f) · [Find the hiring manager](https://warmada.com/job/rowan-digital-infrastructure-director-financial-planning-and-analysis-93576d6a-e25b-400b-957d-fb73bd692426?utm_source=github&utm_medium=list&utm_campaign=finance) |
 | [WellPower - All Jobs](https://warmada.com/companies/wellpower-all-jobs?utm_source=github&utm_medium=list&utm_campaign=finance) | Medical Billing Coordinator | Denver | Nov 17 | [Apply](https://job-boards.greenhouse.io/mentalhealthcenterofdenver/jobs/8207745003) · [Find the hiring manager](https://warmada.com/job/wellpower-all-jobs-medical-billing-coordinator-315cea03-19d3-4940-8cc3-02ddea0fefee?utm_source=github&utm_medium=list&utm_campaign=finance) |
 
-## Atlanta (4)
+## Atlanta (3)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [Mercer Advisors](https://warmada.com/companies/mercer-advisors?utm_source=github&utm_medium=list&utm_campaign=finance) | Tax Associate (Atlanta, GA) | Atlanta | Nov 20 | [Apply](https://job-boards.greenhouse.io/merceradvisors/jobs/5491459008) · [Find the hiring manager](https://warmada.com/job/mercer-advisors-tax-associate-atlanta-ga-e27cab95-e130-4891-9a2d-dacd9ceb3b35?utm_source=github&utm_medium=list&utm_campaign=finance) |
 | [Mercer Advisors](https://warmada.com/companies/mercer-advisors?utm_source=github&utm_medium=list&utm_campaign=finance) | Tax Manager (Atlanta, GA) | Atlanta | Nov 20 | [Apply](https://job-boards.greenhouse.io/merceradvisors/jobs/5491499008) · [Find the hiring manager](https://warmada.com/job/mercer-advisors-tax-manager-atlanta-ga-fe97698a-e7d1-45ce-aaa4-319b95a0e067?utm_source=github&utm_medium=list&utm_campaign=finance) |
-| [Roofstock](https://warmada.com/companies/roofstock?utm_source=github&utm_medium=list&utm_campaign=finance) | Cash Accountant | Atlanta, Georgia, United States; Charlotte, North Carolina, United States; Dallas, Texas, United States; Houston, Texas, United States; Las Vegas, Nevada, United States; Phoenix, Arizona, United States; Tampa, Florida, United States | Nov 19 | [Apply](https://job-boards.greenhouse.io/roofstock/jobs/8950775002) · [Find the hiring manager](https://warmada.com/job/roofstock-cash-accountant-adcbc79d-566f-452c-98e0-2d09d62f1943?utm_source=github&utm_medium=list&utm_campaign=finance) |
-| [Cortland](https://warmada.com/companies/cortland?utm_source=github&utm_medium=list&utm_campaign=finance) | Financial Planning &amp; Analysis (FP&amp;A) Analyst - Atlanta, GA | Atlanta, GA | Nov 16 | [Apply](https://job-boards.greenhouse.io/cortland/jobs/4509554009) · [Find the hiring manager](https://warmada.com/job/cortland-financial-planning-and-analysis-fp-and-a-analyst-atlanta-ga-f8c19ff1-ed33-4d22-b931-6a1b191f8b7d?utm_source=github&utm_medium=list&utm_campaign=finance) |
+| Roofstock | Cash Accountant | Atlanta, Georgia, United States; Charlotte, North Carolina, United States; Dallas, Texas, United States; Houston, Texas, United States; Las Vegas, Nevada, United States; Phoenix, Arizona, United States; Tampa, Florida, United States | Nov 19 | [Apply](https://job-boards.greenhouse.io/roofstock/jobs/8950775002) · [Find the hiring manager](https://warmada.com/job/roofstock-cash-accountant-adcbc79d-566f-452c-98e0-2d09d62f1943?utm_source=github&utm_medium=list&utm_campaign=finance) |
 
 ## Dallas (3)
 
@@ -147,13 +141,7 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Ownwell](https://warmada.com/companies/ownwell?utm_source=github&utm_medium=list&utm_campaign=finance) | Commercial Property Tax Consultant- Houston | Houston, TX | Nov 24 | [Apply](https://job-boards.greenhouse.io/ownwell/jobs/4732107006) · [Find the hiring manager](https://warmada.com/job/ownwell-commercial-property-tax-consultant-houston-f97dd36b-c3b3-4cbb-a0f9-5c8c15e8708f?utm_source=github&utm_medium=list&utm_campaign=finance) |
 
-## Philadelphia (1)
-
-| Company | Role | Location | Posted | Links |
-| --- | --- | --- | --- | --- |
-| [FORT Robotics](https://warmada.com/companies/fort-robotics?utm_source=github&utm_medium=list&utm_campaign=finance) | Accounting Manager | Philadelphia, PA | Nov 16 | [Apply](https://job-boards.greenhouse.io/fortrobotics/jobs/4754619005) · [Find the hiring manager](https://warmada.com/job/fort-robotics-accounting-manager-8ae145ef-e66b-4113-8a48-2ef0ced43dea?utm_source=github&utm_medium=list&utm_campaign=finance) |
-
-## Remote (39)
+## Remote (33)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -190,12 +178,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Coinbase](https://warmada.com/companies/coinbase?utm_source=github&utm_medium=list&utm_campaign=finance) | Credit Risk Manager | Remote - USA | Nov 17 | [Apply](https://www.coinbase.com/careers/positions/8385963?gh_jid=8385963) · [Find the hiring manager](https://warmada.com/job/coinbase-credit-risk-manager-b69c2f44-ddd9-4fc2-aae0-9964ef32e541?utm_source=github&utm_medium=list&utm_campaign=finance) |
 | [Mercer Advisors](https://warmada.com/companies/mercer-advisors?utm_source=github&utm_medium=list&utm_campaign=finance) | Seasonal Tax Preparer (Remote) | Remote, USA | Nov 17 | [Apply](https://job-boards.greenhouse.io/merceradvisors/jobs/5485646008) · [Find the hiring manager](https://warmada.com/job/mercer-advisors-seasonal-tax-preparer-remote-0148424b-d7b8-426d-8d35-607e9efec333?utm_source=github&utm_medium=list&utm_campaign=finance) |
 | [Ensono](https://warmada.com/companies/ensono?utm_source=github&utm_medium=list&utm_campaign=finance) | Global Tax Intern | Remote - United States | Nov 17 | [Apply](https://ensono.com/company/careers/jobs-board/?gh_jid=4753120005) · [Find the hiring manager](https://warmada.com/job/ensono-global-tax-intern-8f128238-21a2-4219-a534-44b5beed536c?utm_source=github&utm_medium=list&utm_campaign=finance) |
-| [Ensono](https://warmada.com/companies/ensono?utm_source=github&utm_medium=list&utm_campaign=finance) | Global Tax Manager | Remote - United States | Nov 16 | [Apply](https://ensono.com/company/careers/jobs-board/?gh_jid=4753116005) · [Find the hiring manager](https://warmada.com/job/ensono-global-tax-manager-3ef4e498-2f89-4cf9-97f1-db8f1293ea4a?utm_source=github&utm_medium=list&utm_campaign=finance) |
-| Narvar | Senior Manager, FP&amp;A | Remote - United States | Nov 16 | [Apply](https://job-boards.greenhouse.io/narvar/jobs/8386618) · [Find the hiring manager](https://warmada.com/job/narvar-senior-manager-fp-and-a-9c100a46-be2b-4935-8465-035c985e2314?utm_source=github&utm_medium=list&utm_campaign=finance) |
-| [SentinelOne](https://warmada.com/companies/sentinelone?utm_source=github&utm_medium=list&utm_campaign=finance) | Senior FP&amp;A Manager | United States - Remote | Nov 16 | [Apply](https://www.sentinelone.com/jobs/?gh_jid=8196290003) · [Find the hiring manager](https://warmada.com/job/sentinelone-senior-fp-and-a-manager-a7378b91-aa6b-428c-b350-4c7a56178b7a?utm_source=github&utm_medium=list&utm_campaign=finance) |
-| [Terac](https://warmada.com/companies/terac?utm_source=github&utm_medium=list&utm_campaign=finance) | Accounting Professionals: Interview on Reconciliation Workflows | United States | Nov 16 | [Apply](https://jobs.ashbyhq.com/terac/21d0f565-1103-4880-9a79-ed3b06a04210) · [Find the hiring manager](https://warmada.com/job/terac-accounting-professionals-interview-on-reconciliation-workflows-5057d15e-99f1-45b5-85ee-2f9e3ae7cde7?utm_source=github&utm_medium=list&utm_campaign=finance) |
-| [Terac](https://warmada.com/companies/terac?utm_source=github&utm_medium=list&utm_campaign=finance) | Finance and Operations Leaders: Interview on Reconciliation Infrastructure | United States | Nov 16 | [Apply](https://jobs.ashbyhq.com/terac/23589c2b-0c68-4535-b1cc-d59310a203c4) · [Find the hiring manager](https://warmada.com/job/terac-finance-and-operations-leaders-interview-on-reconciliation-infrastructure-806f21e2-7c0d-43ce-a4e4-50ad67d20382?utm_source=github&utm_medium=list&utm_campaign=finance) |
-| [OpenLoop Health](https://warmada.com/companies/openloop-health?utm_source=github&utm_medium=list&utm_campaign=finance) | Sr. Director, Accounting Projects &amp; Integrations | United States - Remote | Nov 15 | [Apply](https://jobs.ashbyhq.com/openloophealth/0d9a116b-049d-4aa0-85d1-a8daac346c18) · [Find the hiring manager](https://warmada.com/job/openloop-health-sr-director-accounting-projects-and-integrations-6d6976e7-0323-4d07-9156-43395822e8f2?utm_source=github&utm_medium=list&utm_campaign=finance) |
 
 ## Elsewhere in the US (34)
 
